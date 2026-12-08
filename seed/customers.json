@@ -1,0 +1,51 @@
+[
+  {
+    "id": "cus_alice",
+    "name": "Alice Morgan",
+    "email": "alice@example.com",
+    "deliveryCountry": "GB",
+    "orderCurrency": "GBP",
+    "completedOrdersCount": 3,
+    "abandonedOrdersCount": 1,
+    "discountCoupons": [
+      { "code": "WELCOME10", "expired": false, "discountPercentage": 10, "category": null },
+      { "code": "SOFA15", "expired": false, "discountPercentage": 15, "category": "furniture" },
+      { "code": "OLDTECH20", "expired": true, "discountPercentage": 20, "category": "electronics" }
+    ]
+  },
+  {
+    "id": "cus_brian",
+    "name": "Brian O'Neill",
+    "email": "brian.oneill@example.ie",
+    "deliveryCountry": "IE",
+    "orderCurrency": "EUR",
+    "completedOrdersCount": 0,
+    "abandonedOrdersCount": 0,
+    "discountCoupons": [
+      { "code": "TECH12", "expired": false, "discountPercentage": 12.5, "category": "electronics" },
+      { "code": "WELCOME10", "expired": true, "discountPercentage": 10, "category": null }
+    ]
+  },
+  {
+    "id": "cus_chloe",
+    "name": "Chloe Dubois",
+    "email": "Chloe.Dubois@Example.com",
+    "deliveryCountry": "GB",
+    "orderCurrency": "EUR",
+    "completedOrdersCount": 1,
+    "abandonedOrdersCount": 4,
+    "discountCoupons": []
+  },
+  {
+    "id": "cus_dara",
+    "name": "Dara Kelly",
+    "email": "dara@example.ie",
+    "deliveryCountry": "IE",
+    "orderCurrency": "GBP",
+    "completedOrdersCount": 0,
+    "abandonedOrdersCount": 0,
+    "discountCoupons": [
+      { "code": "FREEBIE", "expired": false, "discountPercentage": 100, "category": null }
+    ]
+  }
+]

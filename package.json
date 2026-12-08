@@ -1,0 +1,35 @@
+{
+  "name": "fena-orders",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "apps/api",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,worker,web -c blue,magenta,green \"npm run dev -w @fena/api\" \"npm run dev:worker -w @fena/api\" \"npm run dev -w @fena/web\"",
+    "dev:multi": "node scripts/dev-multi.mjs",
+    "db:migrate": "npm run db:migrate -w @fena/api",
+    "db:seed": "npm run db:seed -w @fena/api",
+    "db:reset": "npm run db:reset -w @fena/api",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  }
+}

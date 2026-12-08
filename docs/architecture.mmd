@@ -1,0 +1,28 @@
+flowchart TB
+  browser["Browser<br/>React SPA (Vite)"]
+  lb["Load balancer + TLS<br/><i>needed for production</i>"]
+  api["API instances × N<br/>Fastify, stateless"]
+  worker["Worker instances × N<br/>expiry sweep + outbox relay"]
+
+  subgraph pg["PostgreSQL — the single source of truth (managed in production)"]
+    direction LR
+    tables[("orders + lines, products,<br/>customers, coupons,<br/>payment attempts")]
+    outbox[("outbox<br/>confirmation emails, refunds")]
+  end
+
+  email["Email provider<br/><i>simulated</i>"]
+  pay["Payment / refund provider<br/><i>simulated</i>"]
+  broker["Message broker<br/><i>future, only if needed</i>"]
+
+  browser -->|HTTPS| lb --> api
+  api -->|"1. state change + outbox row,<br/>one transaction"| pg
+  worker -->|"2. claim due work<br/>SKIP LOCKED + lease"| pg
+  worker -->|"3. send, key = outbox id"| email
+  worker -->|"3. refund, key = outbox id"| pay
+  api -.->|"payment result<br/>(button today, webhook later)"| pay
+  pg -.->|"relay could publish here"| broker
+
+  classDef future stroke-dasharray: 5 5,fill:#f6f6f6,color:#555
+  classDef sim fill:#fff4dc,stroke:#c9a227
+  class lb,broker future
+  class email,pay sim

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prod_desk",
+    "name": "Oak Writing Desk",
+    "shortDescription": "Solid oak desk, 120 x 60 cm.",
+    "inStock": 5,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 24999, "eurMinor": 28999 }
+  },
+  {
+    "id": "prod_lamp",
+    "name": "Brass Floor Lamp",
+    "shortDescription": "Last unit in stock.",
+    "inStock": 1,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 4999, "eurMinor": 5799 }
+  },
+  {
+    "id": "prod_headphones",
+    "name": "Wireless Headphones",
+    "shortDescription": "Out of stock, available on backorder.",
+    "inStock": 0,
+    "allowSellingWhenOutOfStock": true,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 8999, "eurMinor": 9999 }
+  },
+  {
+    "id": "prod_monitor",
+    "name": "27\" Monitor",
+    "shortDescription": "Sold out, no backorders.",
+    "inStock": 0,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 17900, "eurMinor": 20900 }
+  },
+  {
+    "id": "prod_cable",
+    "name": "USB-C Cable",
+    "shortDescription": "1 m braided cable.",
+    "inStock": 200,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 333, "eurMinor": 389 }
+  },
+  {
+    "id": "prod_giftwrap",
+    "name": "Gift Wrap",
+    "shortDescription": "Uncategorised add-on.",
+    "inStock": 50,
+    "allowSellingWhenOutOfStock": false,
+    "category": null,
+    "priceList": { "gbpMinor": 199, "eurMinor": 249 }
+  },
+  {
+    "id": "prod_mug",
+    "name": "Enamel Mug",
+    "shortDescription": "Sold in GBP only.",
+    "inStock": 30,
+    "allowSellingWhenOutOfStock": false,
+    "category": null,
+    "priceList": { "gbpMinor": 1250 }
+  },
+  {
+    "id": "prod_chair",
+    "name": "Bistro Chair",
+    "shortDescription": "Sold in EUR only.",
+    "inStock": 10,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "eurMinor": 6450 }
+  }
+]
